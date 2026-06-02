@@ -1,0 +1,160 @@
+﻿const site = {
+  name: 'Ediga Sai Bhargav',
+  initials: 'ESB',
+  profileImage: 'images/profile.png',
+  profileAlt:
+    'Professional portrait of Ediga Sai Bhargav wearing a grey blazer and glasses against a blurred urban background',
+  tagline:
+    'Computer Science student Â· Frontend developer Â· Building web applications',
+  heroBadge: 'Open to internships & opportunities',
+  email: 'sai.bhargav.ediga@gmail.com',
+  phone: '+91 9177358858',
+  linkedin: 'https://www.linkedin.com/in/sai-bhargav-ediga-767a3833b/',
+  github: 'https://github.com/SAIBHARGAV-07',
+  vercel: 'https://vercel.com/saibhargav-07s-projects',
+  instagram: 'https://www.instagram.com/mr__dark__op/',
+  resumePath: 'resume/Ediga_Sai_Bhargav_Resume.pdf',
+  about:
+    'Motivated Computer Science Engineering student with strong foundations in programming, frontend development, and problem-solving. Passionate about building responsive web applications and interactive projects. Seeking opportunities to apply technical skills and contribute to innovative software solutions.',
+  skills: [
+    {
+      category: 'Programming',
+      items: ['Python', 'SQL', 'C', 'Java', 'HTML', 'CSS', 'JavaScript'],
+    },
+    {
+      category: 'Core Areas',
+      items: [
+        'Frontend Development',
+        'Web Development',
+        'Responsive UI Design',
+        'Problem Solving',
+      ],
+    },
+    {
+      category: 'Tools & Platforms',
+      items: ['GitHub', 'VS Code', 'Vercel'],
+    },
+  ],
+  projects: [
+    {
+      title: 'Project SLE',
+      subtitle: 'Sustainable Living Education Platform',
+      url: 'https://project-sle.vercel.app/',
+      github: 'https://github.com/SAIBHARGAV-07/PROJECT-SLE',
+      image: 'images/projects/project-sle.png',
+      imageAlt:
+        'Project SLE poster â€” Sustainable Living Education Platform deployed on Vercel',
+      highlights: [
+        'Web-based educational platform for sustainable living awareness and learning.',
+        'Built responsive frontend with HTML, CSS, and JavaScript.',
+        'Interactive course categories covering energy, waste, water, and eco-friendly lifestyle.',
+      ],
+    },
+    {
+      title: 'Crypto Tracker Dash',
+      subtitle: 'Real-Time Market Data & Analytics',
+      url: 'https://project-crypto-alpha.vercel.app',
+      github: 'https://github.com/SAIBHARGAV-07/PROJECT-CRYPTO',
+      image: 'images/projects/project-crypto.png',
+      imageAlt:
+        'Crypto Tracker Dash poster â€” real-time cryptocurrency market dashboard',
+      highlights: [
+        'Cryptocurrency tracking dashboard with live market data and analytics.',
+        'API integration with live price updates and P&L tracking.',
+        'Responsive layouts optimized for desktop and mobile devices.',
+      ],
+    },
+    {
+      title: 'Flappy Bird Neon Edition',
+      subtitle: 'Browser-Based Arcade Game',
+      url: 'https://project-flappybird.vercel.app/',
+      github: 'https://github.com/SAIBHARGAV-07/PROJECT-FLAPPYBIRD',
+      image: 'images/projects/project-flappybird.png',
+      imageAlt:
+        'Flappy Bird Neon Edition poster â€” browser game with smooth gameplay and score tracking',
+      highlights: [
+        'Browser-based Flappy Bird game built with HTML, CSS, JavaScript, and Canvas API.',
+        'Game physics, collision detection, animations, and score tracking.',
+        'Smooth, responsive gameplay with clean and maintainable code.',
+      ],
+    },
+  ],
+  education: [
+    {
+      degree: 'B.Tech in Computer Science and Engineering',
+      institution:
+        'G. Pullaiah College of Engineering and Technology (GPCET), Kurnool',
+      period: '2024 â€“ 2028',
+      score: 'CGPA: 8.4',
+    },
+    {
+      degree: 'Intermediate',
+      institution: 'Sri Chaitanya Junior College',
+      period: '2022 â€“ 2024',
+      score: '81.3%',
+    },
+    {
+      degree: 'Secondary Education',
+      institution: 'Bhashyam School',
+      period: '2022',
+      score: '73%',
+    },
+  ],
+  achievements: [
+    'Maintained a CGPA of 8.4 in B.Tech Computer Science and Engineering.',
+    'Built and deployed multiple responsive web applications on Vercel.',
+    'Developed interactive frontend projects including games and data dashboards.',
+  ],
+  // Files live in /certificates â€” edit titles/issuers here; remove folder when done
+  certificates: [
+    {
+      title: 'Deloti',
+      issuer: 'Certificate Program',
+      file: 'certificates/deloti.pdf',
+    },
+    {
+      title: 'Forage Virtual Experience',
+      issuer: 'Forage',
+      file: 'certificates/forage.pdf',
+    },
+    {
+      title: 'Lloyds Bank â€“ UI/UX Design',
+      issuer: 'Lloyds Banking Group',
+      file: 'certificates/Lloyds UI.UX certificate.pdf',
+    },
+    {
+      title: 'Lloyds Bank â€“ UI/UX Design',
+      issuer: 'Lloyds Banking Group',
+      file: 'certificates/lloyds ui.ux certificate 2.pdf',
+    },
+    {
+      title: 'Quantum Computing',
+      issuer: 'Certificate Program',
+      file: 'certificates/quantum.jpeg',
+    },
+    {
+      title: 'Red Bull â€“ Project Management',
+      issuer: 'Forage / Red Bull',
+      file: 'certificates/redbull.pdf',
+    },
+    {
+      title: 'Tata â€“ Data Analytics',
+      issuer: 'Tata',
+      file: 'certificates/Tata AI certificate.pdf',
+    },
+    {
+      title: 'Walmart â€“ Business Analytics',
+      issuer: 'Forage / Walmart',
+      file: 'certificates/wallmart.pdf',
+    },
+  ],
+  nav: [
+    { label: 'About', href: '#about' },
+    { label: 'Skills', href: '#skills' },
+    { label: 'Projects', href: '#projects' },
+    { label: 'Education', href: '#education' },
+    { label: 'Certificates', href: '#certificates' },
+    { label: 'Contact', href: '#contact' },
+  ],
+}
+
